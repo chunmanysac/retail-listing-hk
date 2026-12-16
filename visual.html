@@ -375,6 +375,15 @@
     color: rgba(245,242,236,0.8);
   }
 
+
+  .channel-card.travel { grid-column: 1 / -1; min-height: 0; }
+  .channel-card.travel::before { background: #C084FC; }
+  .channel-card.travel .pin { background: #C084FC; }
+  .channel-card.travel .partner-grid { grid-template-columns: repeat(7, 1fr); }
+  @media (max-width: 980px) {
+    .channel-card.travel .partner-grid { grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); }
+  }
+
   /* ===== STEPS ===== */
   .steps-band {
     background: var(--bg-2);
@@ -594,8 +603,8 @@
 <section class="channels" id="channels">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow">Five channel types</div>
-      <h2>五類渠道 · 按品類配對</h2>
+      <div class="eyebrow">Six channel types</div>
+      <h2>六類渠道 · 按品類配對</h2>
     </div>
     <div class="channel-grid">
       <article class="channel-card conv">
@@ -647,6 +656,19 @@
         <h3>Theme Park</h3>
         <div class="partner-grid">
           <div class="partner"><div class="p-img"><img src="https://img.shoplineapp.com/media/image_clips/6ac74b44cf587dcd7ba7f493/original.png" alt="HK Disneyland"/></div><div class="p-name">HK Disneyland</div></div>
+        </div>
+      </article>
+      <article class="channel-card travel">
+        <div class="pin" aria-hidden="true">06</div>
+        <h3>Travel Retail</h3>
+        <div class="partner-grid">
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/relay.png" alt="RELAY"/></div><div class="p-name">RELAY</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/hubiz.png" alt="hubiz"/></div><div class="p-name">hubiz</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/flying.png" alt="Flying 飛常香港"/></div><div class="p-name">Flying 飛常香港</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/voyage.png" alt="Voyage Marketplace"/></div><div class="p-name">Voyage Marketplace</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/asia.png" alt="手信棧 ASIA FAVOURITES"/></div><div class="p-name">手信棧 ASIA FAVOURITES</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/travelwell.png" alt="travelwell"/></div><div class="p-name">travelwell</div></div>
+          <div class="partner"><div class="p-img"><img src="assets/logos/travel/fortnum.png" alt="FORTNUM &amp; MASON"/></div><div class="p-name">FORTNUM &amp; MASON</div></div>
         </div>
       </article>
     </div>
