@@ -376,13 +376,9 @@
   }
 
 
-  .channel-card.travel { grid-column: 1 / -1; min-height: 0; }
+  .channel-grid { grid-template-columns: repeat(6, 1fr); }
   .channel-card.travel::before { background: #C084FC; }
   .channel-card.travel .pin { background: #C084FC; }
-  .channel-card.travel .partner-grid { grid-template-columns: repeat(7, 1fr); }
-  @media (max-width: 980px) {
-    .channel-card.travel .partner-grid { grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); }
-  }
 
   /* ===== STEPS ===== */
   .steps-band {
